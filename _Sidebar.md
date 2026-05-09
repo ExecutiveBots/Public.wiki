@@ -56,7 +56,7 @@
 - [[Paperclip-Fork]]
 - [[Container-Architecture]]
 - [[MCP-Integration-Spec]]
-- [[Technical-Architecture|See hub]]
+- [[Technical-Architecture]]
  
 ---
 
