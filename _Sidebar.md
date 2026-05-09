@@ -20,7 +20,7 @@
 <li>[[Operational-Manual]]</li>
 </ul>
 <hr>
-<h2>The Bench</h2>
+<h2>The Skills</h2>
 <p>[[Bill-SOUL]] · [[Bill-SKILL]] · <em>Aristotelian</em><br>
 [[Tom-SOUL]] · [[Tom-SKILL]] · <em>Kantian</em><br>
 [[James-SOUL]] · [[James-SKILL]] · <em>Kantian</em><br>
@@ -29,7 +29,7 @@
 [[Mary-SOUL]] · [[Mary-SKILL]] · <em>Kantian</em><br>
 [[Robert-SOUL]] · [[Robert-SKILL]] · <em>Kantian</em><br>
 [[Edith-SOUL]] · [[Edith-SKILL]] · <em>Kantian</em></p>
-<p>→ [[AI-Executives|See agent hub]]</p>
+</ul>
 <hr>
 <h2>Constitutional (Layer 1)</h2>
 <ul>
