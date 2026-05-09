@@ -79,12 +79,12 @@ Panuwat | [[Pre-Clearance-Queue-Spec]] § 2.2
 <hr>
 </ul>
 <h2>Reading Paths</h2>
-<li>[[docx]]<li>
-<li>[[pptx]]<li>
-<li>[[xlsx]]<li>
-<li>[[pdf]]<li>
-<li>[[canvans]]<li>
-<li>[[branding]]</p>
+<li>[[docx]]</li>
+<li>[[pptx]]</li>
+<li>[[xlsx]]</li>
+<li>[[pdf]]</li>
+<li>[[canvans]]</li>
+<li>[[branding]]</li>
 </ul>
 <hr>
 <h2>Indices (in [[Operational-Manual]])</h2>
