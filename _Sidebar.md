@@ -51,6 +51,15 @@
 </ul>
 <p>→ [[Operational-Playbooks|See hub]]</p>
 <hr>
+<h2>Technical / Platform</h2>
+ 
+- [[Paperclip-Fork]]
+- [[Container-Architecture]]
+- [[MCP-Integration-Spec]]
+→ [[Technical-Architecture|See hub]]
+ 
+---
+
 <h2>Reference (Layer 3)</h2>
 <ul>
 <li>[[Operational-Manual]]</li>
