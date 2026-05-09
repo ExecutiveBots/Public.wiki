@@ -39,7 +39,6 @@
 <li>[[Incident-Response-Matrix]]</li>
 <li>[[Single-Principal-Subscriber-Appendix]]</li>
 </ul>
-<p>→ [[Constitutional-Foundations|See hub]]</p>
 <hr>
 <h2>Procedural (Layer 2)</h2>
 <ul>
@@ -49,7 +48,6 @@
 <li>[[Pre-Clearance-Queue-Spec]]</li>
 <li>[[Periodic-Report-Assembly-Playbook]]</li>
 </ul>
-<p>→ [[Operational-Playbooks|See hub]]</p>
 <hr>
 <h2>Technical / Platform</h2>
  
