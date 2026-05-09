@@ -9,7 +9,7 @@
 ---
 
 
-<h2>Sections</h2>
+<h2>AI-Agents</h2>
 <ul>
 <li>[[AI-Executives]]</li>
 <li>[[Constitutional-Foundations]]</li>
