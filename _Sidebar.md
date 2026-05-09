@@ -7,3 +7,91 @@
 * [[Technical White Paper V3]]
 
 ---
+
+
+<h2>Sections</h2>
+<ul>
+<li>[[AI-Executives]]</li>
+<li>[[Constitutional-Foundations]]</li>
+<li>[[Operational-Playbooks]]</li>
+<li>[[Ethics-Framework]]</li>
+<li>[[Defense-Posture]]</li>
+<li>[[For-Stakeholders]]</li>
+<li>[[Operational-Manual]]</li>
+</ul>
+<hr>
+<h2>The Bench</h2>
+<p>[[Bill-SOUL]] · [[Bill-SKILL]] · <em>Aristotelian</em><br>
+[[Tom-SOUL]] · [[Tom-SKILL]] · <em>Kantian</em><br>
+[[James-SOUL]] · [[James-SKILL]] · <em>Kantian</em><br>
+[[Patricia-SOUL]] · [[Patricia-SKILL]] · <em>Rawlsian</em><br>
+[[Lisa-SOUL]] · [[Lisa-SKILL]] · <em>Aristotelian</em><br>
+[[Mary-SOUL]] · [[Mary-SKILL]] · <em>Kantian</em><br>
+[[Robert-SOUL]] · [[Robert-SKILL]] · <em>Kantian</em><br>
+[[Edith-SOUL]] · [[Edith-SKILL]] · <em>Kantian</em></p>
+<p>→ [[AI-Executives|See agent hub]]</p>
+<hr>
+<h2>Constitutional (Layer 1)</h2>
+<ul>
+<li>[[Take-Notice]]</li>
+<li>[[Ethics-Foundations]]</li>
+<li>[[Executivebots-Architecture]]</li>
+<li>[[Incident-Response-Matrix]]</li>
+<li>[[Single-Principal-Subscriber-Appendix]]</li>
+</ul>
+<p>→ [[Constitutional-Foundations|See hub]]</p>
+<hr>
+<h2>Procedural (Layer 2)</h2>
+<ul>
+<li>[[Governance-Gate]]</li>
+<li>[[Audit-Trail-Spec]]</li>
+<li>[[Subscriber-Onboarding-Playbook]]</li>
+<li>[[Pre-Clearance-Queue-Spec]]</li>
+<li>[[Periodic-Report-Assembly-Playbook]]</li>
+</ul>
+<p>→ [[Operational-Playbooks|See hub]]</p>
+<hr>
+<h2>Reference (Layer 3)</h2>
+<ul>
+<li>[[Operational-Manual]]</li>
+</ul>
+<hr>
+<h2>Defense Surfaces</h2>
+
+Anchor | File
+-- | --
+Marchand / Caremark | [[Audit-Trail-Spec]] § 10
+SOX § 302 / § 906 | [[Audit-Trail-Spec]] § 10.3
+§ 17a-4(b)(4) WORM | [[Audit-Trail-Spec]] § 5
+FRCP 37(e) | [[Audit-Trail-Spec]] § 9
+Item 1.05 cyber | [[Operational-Manual]] § 23
+Reg FD | [[James-SKILL]] § 2.2
+§ 16(b) | [[Pre-Clearance-Queue-Spec]] § 6
+Rule 10b5-1 | [[Pre-Clearance-Queue-Spec]] § 4.3
+Panuwat | [[Pre-Clearance-Queue-Spec]] § 2.2
+
+
+<p>→ [[Defense-Posture|See hub]]</p>
+<hr>
+<h2>Reading Paths</h2>
+<p>→ [[For-Stakeholders|HBR]]<br>
+→ [[For-Stakeholders|Outside Counsel]]<br>
+→ [[For-Stakeholders|Outside Auditor]]<br>
+→ [[For-Stakeholders|SEC / Regulator]]<br>
+→ [[For-Stakeholders|Operating Staff]]<br>
+→ [[For-Stakeholders|Principal]]</p>
+<hr>
+<h2>Indices (in [[Operational-Manual]])</h2>
+<ul>
+<li>§ 34 Glossary</li>
+<li>§ 35 Statutory Index</li>
+<li>§ 36 Case-Law Index</li>
+</ul>
+<hr>
+<h2>Status</h2>
+<p><strong>v1.0</strong> · 2026-05-09<br>
+31 wiki pages</p>
+<p>Modifications to Layer 1 / Layer 2:<br>
+<strong>Gate category #37 (BR)</strong></p>
+<hr>
+<p><em>[[Home|← Back to Home]]</em></p></body></html>
