@@ -76,9 +76,6 @@ Reg FD | [[James-SKILL]] § 2.2
 § 16(b) | [[Pre-Clearance-Queue-Spec]] § 6
 Rule 10b5-1 | [[Pre-Clearance-Queue-Spec]] § 4.3
 Panuwat | [[Pre-Clearance-Queue-Spec]] § 2.2
-
-
-<p>→ [[Defense-Posture|See hub]]</p>
 <hr>
 <h2>Reading Paths</h2>
 <p>→ [[For-Stakeholders|HBR]]<br>
