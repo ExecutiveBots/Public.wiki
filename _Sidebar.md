@@ -77,6 +77,7 @@ Reg FD | [[James-SKILL]] § 2.2
 Rule 10b5-1 | [[Pre-Clearance-Queue-Spec]] § 4.3
 Panuwat | [[Pre-Clearance-Queue-Spec]] § 2.2
 <hr>
+</ul>
 <h2>Reading Paths</h2>
 <li>[[docx]]<li>
 <li>[[pptx]]<li>
@@ -84,6 +85,7 @@ Panuwat | [[Pre-Clearance-Queue-Spec]] § 2.2
 <li>[[pdf]]<li>
 <li>[[canvans]]<li>
 <li>[[branding]]</p>
+</ul>
 <hr>
 <h2>Indices (in [[Operational-Manual]])</h2>
 <ul>
