@@ -78,12 +78,12 @@ Rule 10b5-1 | [[Pre-Clearance-Queue-Spec]] § 4.3
 Panuwat | [[Pre-Clearance-Queue-Spec]] § 2.2
 <hr>
 <h2>Reading Paths</h2>
-<p>→ [[For-Stakeholders|HBR]]<br>
-→ [[For-Stakeholders|Outside Counsel]]<br>
-→ [[For-Stakeholders|Outside Auditor]]<br>
-→ [[For-Stakeholders|SEC / Regulator]]<br>
-→ [[For-Stakeholders|Operating Staff]]<br>
-→ [[For-Stakeholders|Principal]]</p>
+<li>[[docx]]<li>
+<li>[[pptx]]<li>
+<li>[[xlsx]]<li>
+<li>[[pdf]]<li>
+<li>[[canvans]]<li>
+<li>[[branding]]</p>
 <hr>
 <h2>Indices (in [[Operational-Manual]])</h2>
 <ul>
