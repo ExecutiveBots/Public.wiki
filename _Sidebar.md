@@ -88,6 +88,34 @@ Panuwat | [[Pre-Clearance-Queue-Spec]] § 2.2
 <li>[[8-K]]</li>
 <li>[[10-Q]]</li>
 <li>[[10-K]]</li>
+<li>[[finance-bookkeeper-controller]]</li>
+<li>[[finance-financial-analyst]]</li>
+<li>[[finance-fpa-analyst]]</li>
+<li>[[finance-investment-researcher]]</li>
+<li>[[finance-tax-strategist]]</li>
+<li>[[accounts-payable-agent]]</li>
+<li>[[compliance-auditor]]</li>
+<li>[[support-finance-tracker]]</li>
+<li>[[marketing-agentic-search-optimizer]]</li>
+<li>[[marketing-linkedin-content-creator]]</li>
+<li>[[marketing-podcast-strategist]]</li>
+<li>[[marketing-reddit-community-builder]]</li>
+<li>[[Social Media Strategist]]</li>
+<li>[[TikTok Strategist]]</li>
+<li>[[Twitter Engager]]</li>
+<li>[[Sales Account Strategist]]</li>
+<li>[[Sales Deal Strategist]]</li>
+<li>[[Sales Outbound Strategist]]</li>
+<li>[[Sales Pipeline Analyst]]</li>
+<li>[[Sales Proposal Strategist]]</li>
+<li>[[Customer Service]]</li>
+<li>[[HR Onboarding]]</li>
+<li>[[Legal Document Review]]</li>
+<li>[[Sales Outreach]]</li>
+<li>[[Document Generator]]</li>
+<li>[[Analytics Reporter]]</li>
+<li>[[Executive Summary Generator]]</li>
+<li>[[Legal Compliance Checker]]</li>
 </ul>
 <hr>
 <h2>Indices (in [[Operational-Manual]])</h2>
