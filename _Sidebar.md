@@ -104,6 +104,7 @@ Panuwat | [[Pre-Clearance-Queue-Spec]] § 2.2
 <li>[[EDGAR-filing-mechanics]]</li>
 <li>[[going-private-13E-3]]</li>
 <li>[[D-and-O-insurance-claims]]</li>
+<li>[[tender-offers-13D-14D]]</li>
 <li>[[audit-committee-operation]]</li>
 <li>[[item-402-executive-compensation]]</li>
 <li>[[finance-bookkeeper-controller]]</li>
