@@ -92,6 +92,7 @@ Panuwat | [[Pre-Clearance-Queue-Spec]] § 2.2
 <li>[[finance-financial-analyst]]</li>
 <li>[[finance-fpa-analyst]]</li>
 <li>[[finance-investment-researcher]]</li>
+<li>[[derivatives-notes-debt-equity]]</li>
 <li>[[finance-tax-strategist]]</li>
 <li>[[accounts-payable-agent]]</li>
 <li>[[compliance-auditor]]</li>
