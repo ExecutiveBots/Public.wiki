@@ -102,7 +102,7 @@ Panuwat | [[Pre-Clearance-Queue-Spec]] § 2.2
 <li>[[corporate-actions-FINRA-6490]]</li>
 <li>[[OTC-markets-pink-current]]</li>
 <li>[[EDGAR-filing-mechanics]]</li>
-<li>[[going-private-13E-3]</li>
+<li>[[going-private-13E-3]]</li>
 <li>[[D-and-O-insurance-claims]]</li>
 <li>[[audit-committee-operation]]</li>
 <li>[[item-402-executive-compensation]]</li>
