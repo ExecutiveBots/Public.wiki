@@ -96,7 +96,7 @@ Panuwat | [[Pre-Clearance-Queue-Spec]] § 2.2
 <li>[[capital-raising-structures]]</li>
 <li>[[restatement-and-item-4.02]]</li>
 <li>[[reverse-merger-ASC-805-40]]</li>
-<li>[[cybersecurity-incident-1.05]</li>
+<li>[[cybersecurity-incident-1.05]]</li>
 <li>[[NT-10K-NT-10Q-late-filing]]</li>
 <li>[[going-public-S1-S3]]</li>
 <li>[[corporate-actions-FINRA-6490]]</li>
