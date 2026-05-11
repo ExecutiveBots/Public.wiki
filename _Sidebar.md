@@ -78,7 +78,7 @@ Rule 10b5-1 | [[Pre-Clearance-Queue-Spec]] § 4.3
 Panuwat | [[Pre-Clearance-Queue-Spec]] § 2.2
 <hr>
 </ul>
-<h2>Reading Paths</h2>
+<h2>Ops Paths</h2>
 <li>[[docx]]</li>
 <li>[[pptx]]</li>
 <li>[[xlsx]]</li>
